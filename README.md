@@ -9,12 +9,18 @@ A responsive single-page portfolio and coaching enquiry site for an online Physi
 - Teaching approach and editable qualification/experience details
 - Education and professional experience summarized from the provided resume
 - Persistent light/dark theme toggle that follows the device preference initially
-- Contact enquiry form that opens an email draft (no server-side storage)
+- Contact enquiry call to action linked to a hosted Google Form
 - Reduced-motion support and keyboard focus styles
+
+## Deploy to GitHub Pages
+
+This repository is `Pratik-050/Remotely`. The GitHub Actions workflow builds the static site at the correct `/Remotely/` path and deploys automatically when changes are pushed to `main` (or when manually run from Actions).
+
+One-time setup in GitHub: open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then push to `main`. Follow the **Deploy portfolio to GitHub Pages** workflow in the **Actions** tab. The published address will be `https://pratik-050.github.io/Remotely/`.
 
 ## Personalize before publishing
 
-Education and professional details are summarized from the supplied resume. The site intentionally omits the resume’s personal phone number and personal email address. Enquiry drafts are addressed to the separate coaching inbox provided for this site and require the visitor to have an email application configured. Review all resume details for accuracy before publishing; add social links only if you want to publish them.
+Education and professional details are summarized from the supplied resume. The site intentionally omits the resume’s personal phone number and personal email address. The contact call to action uses the configured hosted Google Form. GitHub Pages only hosts static files; it cannot run a private SMTP server or safely store SMTP credentials in client-side code. For direct SMTP delivery, deploy a separate backend or serverless function and point the form to that API. Review all resume details for accuracy before publishing.
 
 ## Run locally
 

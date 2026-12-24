@@ -1,7 +1,5 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
-
-const emailAddress = 'pratik.jobs01@gmail.com'
 
 const courses = [
   {
@@ -37,7 +35,6 @@ const qualifications = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [formMessage, setFormMessage] = useState('')
   const [darkMode, setDarkMode] = useState(() => {
     const savedTheme = window.localStorage.getItem('portfolio-theme')
     return savedTheme ? savedTheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -48,19 +45,6 @@ function App() {
     document.documentElement.style.colorScheme = darkMode ? 'dark' : 'light'
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', darkMode ? '#142225' : '#f8f7f2')
   }, [darkMode])
-
-  function handleEnquiry(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    const formData = new FormData(event.currentTarget)
-    const name = String(formData.get('name') ?? '').trim()
-    const classLevel = String(formData.get('class') ?? '').trim()
-    const message = String(formData.get('message') ?? '').trim()
-
-    const subject = encodeURIComponent(`Coaching enquiry from ${name}`)
-    const body = encodeURIComponent(`Hello,\n\n${message}\n\nStudent class: ${classLevel}\nName: ${name}`)
-    window.location.href = `mailto:${emailAddress}?subject=${subject}&body=${body}`
-    setFormMessage('Your email app is opening with your enquiry.')
-  }
 
   return (
     <div className="site-shell" data-theme={darkMode ? 'dark' : 'light'}>
