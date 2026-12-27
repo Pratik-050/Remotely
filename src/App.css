@@ -1,8 +1,8 @@
-.site-shell { max-width: 1440px; margin: 0 auto; overflow: hidden; background: var(--paper); color: var(--ink); }
+.site-shell { max-width: 1440px; margin: 0 auto; overflow-x: clip; background: var(--paper); color: var(--ink); }
 .site-shell[data-theme='dark'] { --ink: #e7eeea; --paper: #142225; --muted: #a9b9b5; --lime: #ddef86; --rust: #ee9676; --line: #344649; }
 .skip-link { position: absolute; z-index: 20; top: -60px; left: 16px; padding: 12px 18px; background: var(--lime); color: var(--ink); }
 .skip-link:focus { top: 12px; }
-.site-header { height: 88px; padding: 0 7.1%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); position: relative; z-index: 5; background: var(--paper); }
+.site-header { height: 88px; padding: 0 7.1%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; background: var(--paper); }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--lime); font: 24px 'DM Serif Display', serif; }
 .brand-copy { display: grid; gap: 2px; }
@@ -49,7 +49,7 @@
 .orbit { position: absolute; border: 1px solid rgba(81, 117, 101, .19); border-radius: 50%; transform: rotate(-24deg); }
 .orbit--one { width: 68%; height: 65%; left: 12%; top: 20%; }
 .orbit--two { width: 82%; height: 43%; left: 8%; top: 32%; transform: rotate(27deg); }
-.floating-note { position: absolute; right: -24px; bottom: 60px; display: flex; align-items: center; gap: 10px; padding: 14px 18px; background: var(--lime); box-shadow: 0 8px 25px #34443b16; color: var(--ink); font: 14px/1.35 'DM Serif Display', serif; transform: rotate(3deg); }
+.floating-note { position: absolute; right: -24px; bottom: 60px; display: flex; align-items: center; gap: 10px; padding: 14px 18px; background: var(--lime); box-shadow: 0 8px 25px #34443b16; color: #000; font: 14px/1.35 'DM Serif Display', serif; transform: rotate(3deg); }
 .floating-spark { font-size: 24px; color: var(--rust); }
 .hero-bottomline { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; margin-top: -1px; color: #687578; font-size: 8px; font-weight: 700; letter-spacing: .14em; }
 .bottomline-rule { height: 1px; flex: 1; background: var(--line); }

@@ -10,14 +10,6 @@ const courses = [
     topics: ['Mechanics', 'Electricity & magnetism', 'Waves & optics'],
     tone: 'course-card--navy',
   },
-  {
-    number: '02',
-    title: 'Physics + Chemistry',
-    classes: 'Classes 9 & 10',
-    description: 'Make the fundamentals feel intuitive, with clear explanations and guided practice.',
-    topics: ['Motion & force', 'Matter & atoms', 'Light & reactions'],
-    tone: 'course-card--sand',
-  },
 ]
 
 const teachingSteps = [
@@ -31,6 +23,7 @@ const qualifications = [
   { label: 'B.Tech CGPA', value: '8.33 / 10' },
   { label: 'Higher Secondary · WBCHSE', value: '96% · Belrui N.G. Institution' },
   { label: 'JEE Mains', value: '98.5%ile · Self taught and PW' },
+  { label: 'WBJEE', value: 'Rank around 1800' },
 ]
 
 function App() {
@@ -89,10 +82,10 @@ function App() {
           <div className="hero-content">
             <p className="eyebrow"><span className="eyebrow-dot" /> ONLINE SCIENCE CLASSES · INDIA</p>
             <h1 id="hero-title">Make sense of<br /><span>what moves</span><br />the world.</h1>
-            <p className="hero-description">Physics and Chemistry, taught with clarity, curiosity and a little more “aha!”. For Classes 9–12, wherever you are in India.</p>
+            <p className="hero-description">Physics and Chemistry, taught with clarity, curiosity and a little more “aha!”. For Classes 11–12, wherever you are in India.</p>
             <div className="hero-actions">
               <a className="button button--primary" href="#courses">Explore classes <span aria-hidden="true">↗</span></a>
-              <a className="text-link" href="#about">Meet your teacher <span aria-hidden="true">↓</span></a>
+              <a className="text-link" href="#about">Meet your instructor <span aria-hidden="true">↓</span></a>
             </div>
             <div className="hero-note"><span className="note-icon" aria-hidden="true">✳</span> Concepts first. Confidence follows.</div>
           </div>
@@ -120,7 +113,8 @@ function App() {
 
         <section className="board-strip" aria-label="Boards and classes">
           <p>MADE FOR YOUR SYLLABUS</p>
-          <div className="board-list"><span>CBSE</span><i /> <span>ISC</span><i /> <span>State Boards</span><i /> <span>Classes 9—12</span></div>
+          <p>Designed for the latest curriculum and learning objectives of Classes 11 and 12.</p>
+          <div className="board-list"><span>CBSE</span><i /> <span>ISC</span><i /> <span>State Boards</span><i /> <span>Classes 11—12</span></div>
           <span className="board-note">All across India <span aria-hidden="true">↗</span></span>
         </section>
 
@@ -154,7 +148,7 @@ function App() {
 
         <section className="about-section section" id="about" aria-labelledby="about-title">
           <div className="about-note"><span className="about-stamp">A LITTLE<br />ABOUT ME</span><span className="about-doodle" aria-hidden="true">✳</span><p>GOOD TEACHING<br />STARTS WITH<br />GOOD QUESTIONS.</p></div>
-          <div className="about-copy"><p className="eyebrow">YOUR TEACHER, YOUR GUIDE</p><h2 id="about-title">Hello, I’m <em>Pratik.</em></h2><p className="about-lede">I’m a Software Engineer who loves making complex ideas easier to understand.</p><p className="about-body">My experience building software has taught me to break big problems into clear, manageable steps. I’m bringing that same thoughtful, concept-first approach to online Physics and Chemistry classes.</p>
+          <div className="about-copy"><p className="eyebrow">YOUR INSTRUCTOR, YOUR GUIDE</p><h2 id="about-title">Hello, I’m <em>Pratik.</em></h2><p className="about-lede">I’m a Software Engineer who loves making complex ideas easier to understand.</p><p className="about-body">My experience building software has taught me to break big problems into clear, manageable steps. I’m bringing that same thoughtful, concept-first approach to online Physics classes.</p>
             <div className="credentials" aria-label="Education">
               {qualifications.map((item) => <div className="credential" key={item.label}><span>{item.label}</span><strong>{item.value}</strong></div>)}
             </div>
