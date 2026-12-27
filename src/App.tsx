@@ -152,7 +152,7 @@ function App() {
             <div className="credentials" aria-label="Education">
               {qualifications.map((item) => <div className="credential" key={item.label}><span>{item.label}</span><strong>{item.value}</strong></div>)}
             </div>
-            <div className="experience-note"><span>ALSO BUILDING IN TECH</span><p><strong>Data Engineer (DevOps)</strong> · HSBC Technology India, 2026–present</p><p><strong>Software Development Engineer Intern</strong> · Typeface.ai, 2026</p></div>
+            <div className="experience-note"><span>ALSO BUILDING IN TECH</span><p><strong>Software Engineer</strong> · 2026–present</p></div>
             <a className="text-link text-link--dark" href="#contact">Get to know me <span aria-hidden="true">↗</span></a>
           </div>
         </section>
